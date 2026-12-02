@@ -29,7 +29,7 @@ Il programma si collega a un database chiamato `spese_personali`. Va creato una 
 /Library/PostgreSQL/18/bin/psql -U postgres -d spese_personali -f sql/database.sql
 ```
 
-In alternativa, da pgAdmin: creare il database `spese_personali`, aprire il Query Tool e eseguire il contenuto di `sql/database.sql`.
+In alternativa, da pgAdmin: creare il database `spese_personali`, aprire il Query Tool ed eseguire il contenuto di `sql/database.sql`.
 
 Lo script comincia con `drop table if exists`, quindi rieseguirlo cancella tutti i dati inseriti e riporta il database ai soli dati di esempio.
 
@@ -80,4 +80,4 @@ Dal menu principale si sceglie scrivendo il numero e premendo Invio:
    - elenco completo delle spese ordinate per data
 5. **Esci**
 
-Il programma controlla che data e mese abbiano il formato corretto e che l'importo sia un numero valido, e in caso contrario mostra un messaggio di errore e torna al menu.
+Il programma controlla che l'importo sia un numero valido, e in caso contrario mostra un messaggio di errore e torna al menu.
